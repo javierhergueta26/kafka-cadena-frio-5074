@@ -1,0 +1,8 @@
+ALERTA FRÍO | Partición: 2 | Offset: 1 | Datos: {"vehiculo": "CAM-01", "temp_c": -16.58, "lat": 37.3666, "lon": -5.995, "timestamp_iso": "2026-11-26T18:15:34Z"}
+ALERTA FRÍO | Partición: 2 | Offset: 2 | Datos: {"vehiculo": "CAM-01", "temp_c": -15.4, "lat": 37.3835, "lon": -5.992, "timestamp_iso": "2026-11-26T18:15:36Z"}
+ALERTA FRÍO | Partición: 1 | Offset: 5 | Datos: {"vehiculo": "CAM-04", "temp_c": -16.89, "lat": 37.4133, "lon": -6.0178, "timestamp_iso": "2026-11-26T18:15:37Z"}
+ALERTA FRÍO | Partición: 0 | Offset: 6 | Datos: {"vehiculo": "CAM-03", "temp_c": -14.4, "lat": 37.3922, "lon": -5.9628, "timestamp_iso": "2026-11-26T18:15:45Z"}
+ALERTA FRÍO | Partición: 1 | Offset: 15 | Datos: {"vehiculo": "CAM-04", "temp_c": -14.03, "lat": 37.4025, "lon": -6.008, "timestamp_iso": "2026-11-26T18:15:48Z"}
+ALERTA FRÍO | Partición: 1 | Offset: 16 | Datos: {"vehiculo": "CAM-02", "temp_c": -15.25, "lat": 37.4026, "lon": -6.0095, "timestamp_iso": "2026-11-26T18:15:49Z"}
+ALERTA FRÍO | Partición: 0 | Offset: 10 | Datos: {"vehiculo": "CAM-03", "temp_c": -15.17, "lat": 37.3921, "lon": -5.9891, "timestamp_iso": "2026-11-26T18:15:53Z"}
+ALERTA FRÍO | Partición: 1 | Offset: 23 | Datos: {"vehiculo": "CAM-04", "temp_c": -15.53, "lat": 37.4004, "lon": -5.9597, "timestamp_iso": "2026-11-26T18:15:56Z"}
